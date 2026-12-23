@@ -5,7 +5,7 @@
 const path = require('path');
 
 /** TCP port the HTTP + WebSocket server binds to */
-const PORT = parseInt(process.env.PORT || '3000', 10);
+const PORT = parseInt(process.env.PORT || '3001', 10);
 
 /** Telegram Bot API token — obtained from @BotFather */
 const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN || '';

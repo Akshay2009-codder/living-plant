@@ -43,7 +43,7 @@ const httpServer = http.createServer((req, res) => {
 
   // Static file serving from server/public/
   const safePath = path.normalize(pathname).replace(/^(\.\.[\/\\])+/, '');
-  const targetPath = safePath === '/' ? 'index.html' : safePath;
+  const targetPath = (safePath === '/' || safePath === '\\' || pathname === '/') ? 'index.html' : safePath;
   const filePath = path.join(PUBLIC_DIR, targetPath);
 
   if (filePath.startsWith(PUBLIC_DIR) && fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
