@@ -23,7 +23,7 @@ try {
   WebSocket = require('../server/node_modules/ws');
 }
 
-const WS_URL = process.env.DEVICE_WS_URL || 'ws://localhost:3001/device';
+const WS_URL = process.env.DEVICE_WS_URL || 'ws://localhost:3000/device';
 
 // ── Simulation state ──────────────────────────────────────────────────────────
 let soil = 60.0;
